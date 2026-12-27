@@ -14,6 +14,7 @@ Turns your clips, photos and a song into a music video that is cut to the beat. 
 - **Your choice for the middle.** Layouts with a picture in the middle have a separate list of clips for it.
 - **Several templates in one video.** Set how long each part lasts, with matching transitions in between.
 - **Sound of your clips.** Mix it with the song, with a volume for each.
+- **A thumbnail editor.** Pick a moment of your video, add texts with outlines, shadows, glow or 3D, and save it as a picture.
 - **An editable timeline.** Click a shot to change its clip or its position. The rest stays as it is.
 - **Effects and motion.** Colour looks, beat flash, zoom on accents and slow motion through photos.
 - **Exports for every screen.** 16:9, 9:16 and square, up to 4K, with NVIDIA, Intel or AMD encoding if your PC has it.
@@ -22,7 +23,7 @@ Turns your clips, photos and a song into a music video that is cut to the beat. 
 
 ## Getting started
 
-1. Download `PMV-Creator-7.1-Windows.zip` from the [releases page](https://github.com/Shorx-wq/pmv-creator/releases/latest) and unpack it.
+1. Download `PMV-Creator-7.2-Windows.zip` from the [releases page](https://github.com/Shorx-wq/pmv-creator/releases/latest) and unpack it.
 2. Start **PMV Creator.exe** in the unpacked folder.
 3. The first time, click **Download FFmpeg** (120 MB). PMV Creator needs this free program to read and write videos.
 4. Drop your clips and a song into the window, pick a look and click **Export video**.
